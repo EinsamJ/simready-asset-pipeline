@@ -1,0 +1,33 @@
+# Blender
+*.blend
+*.blend1
+*.blend2
+*.blend[0-9]*
+
+# USD 成品（体积大，且是生成物）
+*.usdc
+*.usda
+*.usdz
+
+# 贴图 / 素材
+*.exr
+*.hdr
+*.psd
+*.tif
+*.tiff
+tex/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 临时
+tmp/
+*.log
