@@ -48,3 +48,8 @@ Blender + bpy + USD 工具集：把 3D 资产按「仿真就绪（sim-ready）�
 
 见 \[docs/conventions.md](docs/conventions.md)
 
+## 资产
+
+| 资产 | 类型 | 渲染面数 | 碰撞面数 | 文件 |
+|---|---|---|---|---|
+| Tree_Landscape_01 | 植被 | 21,640 | 40 | [manifest](reports/luoboshu_manifest.json) |

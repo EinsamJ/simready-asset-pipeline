@@ -1,0 +1,20 @@
+{
+  "name": "Tree_Landscape_01",
+  "category": "vegetation",
+  "units": "meters",
+  "up_axis": "Z",
+  "file": "luoboshu.usdc",
+  "dimensions_m": {
+    "x": 4.303,
+    "y": 4.432,
+    "z": 2.737
+  },
+  "triangles": {
+    "render": 21640,
+    "collision": 40
+  },
+  "materials": 2,
+  "collision_bodies": 1,
+  "joints": 0,
+  "source": "self-made"
+}
