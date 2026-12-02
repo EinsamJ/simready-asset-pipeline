@@ -1,0 +1,14 @@
+{
+  "name": "Toolbox_Industrial_01",
+  "category": "tool_prop",
+  "units": "meters",
+  "up_axis": "Z",
+  "file": "toolbox.usdc",
+  "dimensions_m": { "x": 0.275, "y": 0.47, "z": 0.28 },
+  "triangles": { "render": 3964, "collision": 12 },
+  "materials": 3,
+  "collision_bodies": 1,
+  "joints": 0,
+  "texture_set": "2K PBR (rusty metal + plastic)",
+  "source": "self-made"
+}
